@@ -2,54 +2,59 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
     <title>フォーム入力</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>フォーム入力</h1>
+    <header>
+         <h1 class="form-title">フォーム入力</h1>
+    </header>
+
+    <main class="form-container">
         <form action="confirm.php" method="POST">
-            <div>
+            <div class="form-group">
                 <label for="name">名前:</label>
-                <input type="text" name="name" id="name" required>
+                <input type="text" id="name" name="name" class="input-field" required>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="age">年齢:</label>
-                <input type="number" name="age" id="age" required>
+                <input type="number" id="age" name="age" class="input-field" min="0" max="150" required>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="phone">電話番号:</label>
-                <input type="text" name="phone" id="phone">
+                <input type="tel" id="phone" name="phone" class="input-field" pattern="[0-9-]*" title="半角数字とハイフンのみ使用できます" required>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="email">メールアドレス:</label>
-                <input type="email" name="email" id="email" required>
+                <input type="email" id="email" name="email" class="input-field" required>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="address">住所:</label>
-                <input type="text" name="address" id="address">
+                <input type="text" id="address" name="address" class="input-field"  required>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="question">質問:</label>
-                <textarea name="question" id="question"></textarea>
+                <textarea id="question" name="question" class="input-field"></textarea>
             </div>
 
-            <div>
+            <div class="form-group">
                 <label for="gender">性別:</label>
-                <select name="gender" id="gender">
+                <select id="gender" name="gender" required> 
                   <option value="男性">男性</option>
                   <option value="女性">女性</option>
-                  <option value="回答しない">回答しない</option>
+                  <option value="その他">その他</option>
                 </select>
             </div>
 
+            <div class="button-group">
             <button type="submit" class="submit-btn">送信</button>
+            </div>
         </form>     
-    </div>
+    </main>
 </body>
 </html>

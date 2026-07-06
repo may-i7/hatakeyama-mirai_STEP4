@@ -1,52 +1,75 @@
 body {
-    background-color: #f4f4f4;
+    background-color: #f0f0f0;
     font-family: sans-serif;
+    margin: 0;
+    padding: 0;
 }
-.container {
-    background-color: white;
-    width: 400px;
-    margin: 50px auto;
-    padding: 20px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-}
-h1 {
+.form-title {
     text-align: center;
     color: #333;
+    margin-top: 40px;
+    margin-bottom: 20px;
 }
-label {
+.form-container {
+    background-color: #fff;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 5px;
     font-weight: bold;
+    text-align: left;
 }
 
-input[type="text"],
-input[type="number"],
-input[type="email"],
-textarea,
+.input-field{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
 select {
     width: 100%;
     padding: 10px;
-    margin-bottom: 20px;
+    box-sizing: border-box;
     border: 1px solid #ccc;
     border-radius: 4px;
-    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
 }
+
 textarea {
     height: 35px;
 }
 
+.button-group {
+    text-align: left;
+    margin-top: 25px;
+}
+
 .submit-btn {
-    display: block;
-    width: 100px;
-    margin: 0;
-    padding: 10px;
     background-color: #007bff;
-    color: white;
+    color: #fff;
     border: none;
+    padding: 10px 30px;
     border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
 }
+
 .submit-btn:hover {
     background-color: #0056b3;
 }
+    
